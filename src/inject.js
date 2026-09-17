@@ -1,0 +1,1 @@
+(function(){try{console.log("AlphaPorno Downloader inject script loaded")}catch{}window.cancelDownload||(window.cancelDownload=function(o){try{window.postMessage({type:"AP_CANCEL_DOWNLOAD",downloadId:String(o)},"*")}catch{}});try{window.postMessage({type:"ALPHAPORNO_PING",ts:Date.now()},"*")}catch{}})();
